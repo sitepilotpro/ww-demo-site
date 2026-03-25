@@ -1,0 +1,112 @@
+{
+  "services": [
+    {
+      "slug": "house-soft-washing",
+      "title": "House Soft Washing",
+      "h1": "Professional House Soft Washing in Pickens County, SC",
+      "meta_description": "Safe, low-pressure house soft washing in Easley, Pickens, Clemson & the Upstate SC area. Remove mold, mildew, algae & dirt without damaging your siding. Free estimates — call (864) 671-8516.",
+      "hero_image": "yelp-photo-house-wash.jpg",
+      "gallery_images": ["yelp-photo-4.jpg", "yelp-photo-6.jpg", "yelp-photo-9.jpg", "yelp-photo-8.jpg"],
+      "icon_svg": "<path d='M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/><polyline points='9 22 9 12 15 12 15 22'/>",
+      "intro": "Your home's exterior takes a beating from South Carolina's humid climate. Mold, mildew, algae, and dirt build up on siding, brick, stucco, and painted surfaces — making your house look years older than it is. Our soft washing service uses a safe, low-pressure technique combined with professional-grade biodegradable cleaning solutions to remove these contaminants at the root, without the risk of damage that high-pressure washing can cause.",
+      "benefits": ["Safe for all siding types — vinyl, Hardie board, brick, stucco, and painted wood", "Kills mold, mildew, and algae at the root for longer-lasting results", "Low-pressure application eliminates the risk of water intrusion or surface damage", "Biodegradable, eco-friendly cleaning solutions safe for landscaping and pets", "Dramatically improves curb appeal and property value"],
+      "process": "We start with a thorough inspection of your home's exterior, identifying problem areas and the type of surface material. Our crew then applies our proprietary soft wash solution — a low-pressure mix of specialized surfactants and mildewcides — that breaks down organic growth on contact. After allowing the solution to dwell, we rinse everything clean with gentle low-pressure water. The result is a home that looks freshly painted, with protection that lasts months longer than traditional pressure washing.",
+      "faqs": [
+        {"q": "Is soft washing safe for my siding?", "a": "Absolutely. Soft washing uses about 1/10th the pressure of a standard garden hose. It's safe for vinyl, Hardie board, brick, stucco, wood, and painted surfaces. The cleaning power comes from the solution, not the pressure."},
+        {"q": "How long do soft wash results last?", "a": "Typically 2-3 times longer than traditional pressure washing. Because we kill mold, mildew, and algae at the root rather than just blasting it off the surface, regrowth is significantly slower. Most homes stay clean for 1-2 years."},
+        {"q": "Will the chemicals harm my plants or pets?", "a": "We use biodegradable, eco-friendly cleaning solutions. We also pre-wet and protect your landscaping before and during the wash. Once rinsed and dried, the treated surfaces are completely safe for children and pets."},
+        {"q": "How much does house soft washing cost?", "a": "Pricing depends on the size of your home, the level of buildup, and accessibility. Most residential soft washes in the Pickens County area range from $250-$600. Call us for a free, no-obligation estimate."}
+      ]
+    },
+    {
+      "slug": "driveway-concrete-cleaning",
+      "title": "Driveway & Concrete Cleaning",
+      "h1": "Driveway & Concrete Pressure Washing in Pickens County, SC",
+      "meta_description": "Professional driveway and concrete pressure washing in Easley, Clemson, Pickens & Upstate SC. Remove oil stains, tire marks, mold & grime. Free estimates — (864) 671-8516.",
+      "hero_image": "yelp-photo-concrete.jpg",
+      "gallery_images": ["yelp-photo-1.jpg", "yelp-photo-2.jpg", "yelp-photo-10.jpg"],
+      "icon_svg": "<rect x='1' y='6' width='22' height='12' rx='2'/><path d='M1 10h22'/>",
+      "intro": "Your driveway is the first thing visitors see when they pull up to your home. Over time, oil stains, tire marks, mold, algae, and ground-in dirt can make even the newest concrete look neglected. Our professional surface cleaning equipment uses rotating high-pressure nozzles that deliver an even, streak-free clean across every square foot — restoring your driveway, sidewalks, patios, and parking areas to like-new condition.",
+      "benefits": ["Powerful surface cleaner equipment for streak-free, even results", "Removes oil stains, tire marks, rust, mold, algae, and embedded grime", "Works on concrete, pavers, stamped concrete, flagstone, and brick", "Dramatically improves curb appeal — one of the most visible upgrades you can make", "Prevents slip hazards caused by algae and mildew buildup"],
+      "process": "We use commercial-grade surface cleaners — spinning dual-nozzle units that hover over the concrete, delivering consistent high-pressure cleaning without the tiger-striping that a handheld wand can leave. For stubborn oil stains, we pre-treat the area with a degreasing solution. After the main clean, we edge along all borders with a turbo nozzle for crisp, clean lines. The transformation is immediate and dramatic.",
+      "faqs": [
+        {"q": "Can you remove oil stains from concrete?", "a": "Yes. We pre-treat oil and grease stains with a commercial degreasing solution before pressure washing. While extremely old or deep stains may lighten rather than fully disappear, most oil stains are removed or significantly reduced."},
+        {"q": "Will pressure washing damage my concrete?", "a": "Not when done properly. Our surface cleaner equipment distributes pressure evenly, preventing the etching or 'tiger-striping' that improper technique can cause. We adjust pressure settings based on the age and condition of your concrete."},
+        {"q": "How often should I have my driveway cleaned?", "a": "In the Upstate SC climate, we recommend annual cleaning to prevent buildup. High-traffic areas or shaded driveways that collect more moisture may benefit from cleaning every 6-8 months."},
+        {"q": "Do you clean more than driveways?", "a": "Absolutely. We clean sidewalks, patios, pool decks, parking lots, garage floors, retaining walls, and any other concrete or paver surface. If it's flat and hard, we can clean it."}
+      ]
+    },
+    {
+      "slug": "roof-cleaning",
+      "title": "Roof Cleaning",
+      "h1": "Safe Roof Cleaning & Soft Washing in Pickens County, SC",
+      "meta_description": "Professional roof cleaning in Easley, Clemson, Pickens & Upstate SC. Soft wash techniques safely remove black streaks, algae & moss. Extend roof life — call (864) 671-8516.",
+      "hero_image": "yelp-photo-church.jpg",
+      "gallery_images": ["yelp-photo-15.jpg", "yelp-photo-17.jpg"],
+      "icon_svg": "<path d='M3 3l7.07 16.97 2.51-7.39 7.39-2.51L3 3z'/><path d='M13 13l6 6'/>",
+      "intro": "Those ugly black streaks on your roof aren't just dirt — they're Gloeocapsa magma, a type of algae that feeds on the limestone filler in asphalt shingles. Left untreated, it shortens your roof's lifespan and can void your shingle warranty. Our soft wash roof cleaning service kills this algae at the root using manufacturer-approved methods that are safe for asphalt, tile, metal, and slate roofs.",
+      "benefits": ["Kills Gloeocapsa magma algae at the root — not just on the surface", "ARMA-approved soft wash methods safe for all roofing materials", "Extends roof lifespan by preventing premature granule loss", "Restores your roof's original appearance and color", "May help maintain or reinstate shingle manufacturer warranty compliance"],
+      "process": "Roof cleaning requires a gentle touch. We never use high pressure on roofing material — period. Our process follows Asphalt Roofing Manufacturers Association (ARMA) guidelines: we apply a specialized soft wash solution at low pressure that kills algae, moss, and lichen on contact. After a controlled dwell time, rain naturally rinses the residue away over the following days. The result is a clean roof that stays clean far longer than a pressure-washed one.",
+      "faqs": [
+        {"q": "Is it safe to pressure wash a roof?", "a": "No — high pressure can blast away protective granules from asphalt shingles, void warranties, and cause leaks. That's why we exclusively use soft washing, which relies on cleaning solutions rather than pressure to do the work."},
+        {"q": "What are the black streaks on my roof?", "a": "Those streaks are caused by Gloeocapsa magma, an algae that feeds on the limestone in asphalt shingles. It's extremely common in the humid Southeast. It doesn't just look bad — it actively shortens your roof's life."},
+        {"q": "How long does a roof cleaning last?", "a": "Because we kill the algae at the root, results typically last 3-5 years depending on your roof's sun exposure, surrounding tree cover, and local humidity levels."},
+        {"q": "Will roof cleaning void my warranty?", "a": "Our soft wash method follows ARMA guidelines, which most shingle manufacturers require. In fact, many warranties require periodic cleaning to remain valid. We can provide documentation of our cleaning method if needed."}
+      ]
+    },
+    {
+      "slug": "deck-fence-restoration",
+      "title": "Deck & Fence Restoration",
+      "h1": "Deck & Fence Cleaning and Restoration in Pickens County, SC",
+      "meta_description": "Professional deck and fence cleaning and restoration in Easley, Clemson, Pickens & Upstate SC. Brighten weathered wood, remove mold & gray. Free estimates — (864) 671-8516.",
+      "hero_image": "yelp-photo-5.jpg",
+      "gallery_images": ["yelp-photo-11.jpg", "yelp-photo-14.jpg"],
+      "icon_svg": "<path d='M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z'/><line x1='4' y1='22' x2='4' y2='15'/>",
+      "intro": "South Carolina's heat and humidity take a heavy toll on outdoor wood. Decks, fences, pergolas, and gazebos turn gray, grow mold and mildew, and develop a slippery film that makes them unsafe and uninviting. Our wood restoration process carefully cleans, brightens, and revitalizes weathered wood — bringing back its natural beauty and making it ready for staining or sealing.",
+      "benefits": ["Restores gray, weathered wood to its natural color and grain", "Removes mold, mildew, algae, and slippery biofilm from wood surfaces", "Prepares surfaces for staining, sealing, or painting", "Safe cleaning methods that won't splinter or damage wood fibers", "Extends the life of your deck, fence, or pergola investment"],
+      "process": "Wood requires a different approach than concrete or siding. We start with a specialized wood cleaning solution that breaks down mold, mildew, and gray oxidation without damaging the wood fibers. After a controlled dwell time, we rinse with carefully adjusted low pressure. For decks and fences that have turned gray, we follow up with a wood brightener that restores the natural pH and color of the wood. The result is a surface that looks new and is perfectly prepped for stain or sealant.",
+      "faqs": [
+        {"q": "Will pressure washing damage my deck?", "a": "High pressure can splinter wood, raise the grain, and cause permanent damage. That's why we use carefully controlled low pressure combined with professional cleaning solutions. The chemicals do the work — not brute force."},
+        {"q": "Can you remove the gray from old wood?", "a": "Yes. The gray color on weathered wood is caused by UV oxidation and can be reversed with our wood brightening process. Most decks and fences look dramatically lighter and more natural after treatment."},
+        {"q": "Should I stain my deck after cleaning?", "a": "We strongly recommend it. A clean, brightened deck accepts stain and sealant much more evenly and effectively. Cleaning alone exposes the fresh wood, which will weather again without protection."},
+        {"q": "How often should decks be cleaned?", "a": "In the Upstate SC climate, we recommend cleaning and resealing every 1-2 years for the best appearance and protection. Shaded decks or those under trees may need attention more frequently."}
+      ]
+    },
+    {
+      "slug": "brick-restoration",
+      "title": "Brick Restoration",
+      "h1": "Professional Brick Cleaning & Restoration in Pickens County, SC",
+      "meta_description": "Professional brick cleaning and restoration in Easley, Clemson, Pickens & Upstate SC. Remove efflorescence, staining, mold & buildup. Free estimates — (864) 671-8516.",
+      "hero_image": "yelp-photo-3.jpg",
+      "gallery_images": ["yelp-photo-1.jpg", "yelp-photo-10.jpg", "yelp-photo-12.jpg"],
+      "icon_svg": "<rect x='2' y='2' width='20' height='20' rx='2'/><path d='M7 2v20'/><path d='M17 2v20'/><path d='M2 12h20'/>",
+      "intro": "Brick is one of the most durable building materials, but even brick accumulates years of grime, efflorescence (white mineral deposits), mold, algae, and atmospheric staining. Whether it's a brick home, chimney, retaining wall, or historic structure, our brick restoration process safely removes buildup while preserving the integrity of the mortar and brick face.",
+      "benefits": ["Removes efflorescence, mold, algae, atmospheric staining, and mortar smears", "Safe for both modern and historic masonry", "Restores the original color and character of brick surfaces", "Gentle techniques that protect mortar joints", "Works on walls, chimneys, retaining walls, steps, and walkways"],
+      "process": "Brick restoration requires an understanding of masonry. We assess the type of brick, the condition of the mortar, and the nature of the staining before selecting the right approach. For most residential brick, we apply a specialized masonry cleaning solution that dissolves mineral deposits, organic growth, and carbon staining. We then rinse with controlled pressure — high enough to remove buildup, low enough to protect the mortar joints. For historic or softer brick, we use even gentler methods.",
+      "faqs": [
+        {"q": "What is the white stuff on my brick?", "a": "That's efflorescence — mineral salt deposits that leach out of the brick or mortar when moisture evaporates. It's very common and not harmful to the brick, but it looks unsightly. Our cleaning process removes it effectively."},
+        {"q": "Can you clean old or historic brick?", "a": "Yes. We adjust our methods based on the age and type of brick. Older, softer brick requires gentler cleaning solutions and lower pressure. We have experience with both modern and heritage masonry."},
+        {"q": "Will cleaning damage the mortar?", "a": "Not with our methods. We carefully control pressure and chemical concentration to clean the brick face without eroding mortar joints. If we notice any pre-existing mortar issues, we'll let you know."},
+        {"q": "How long does brick restoration take?", "a": "Most residential brick projects take 2-4 hours depending on the size and condition. Larger commercial buildings or heavily stained surfaces may take a full day. We'll give you a time estimate with your quote."}
+      ]
+    },
+    {
+      "slug": "commercial-cleaning",
+      "title": "Commercial Cleaning",
+      "h1": "Commercial Pressure Washing & Exterior Cleaning in Pickens County, SC",
+      "meta_description": "Professional commercial pressure washing in Easley, Clemson, Pickens & Upstate SC. Storefronts, churches, HOAs, parking lots & more. Free estimates — (864) 671-8516.",
+      "hero_image": "yelp-photo-church.jpg",
+      "gallery_images": ["yelp-photo-7.jpg", "yelp-photo-promo.jpg", "yelp-photo-mailer.jpg"],
+      "icon_svg": "<path d='M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z'/><path d='M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2'/><path d='M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2'/><path d='M10 6h4'/><path d='M10 10h4'/><path d='M10 14h4'/><path d='M10 18h4'/>",
+      "intro": "First impressions matter in business. A clean, well-maintained exterior tells customers, tenants, and visitors that you care about quality. Our commercial exterior cleaning services keep storefronts, office buildings, churches, HOA common areas, parking lots, and industrial facilities looking their best year-round.",
+      "benefits": ["Storefronts, office buildings, churches, multi-family, and industrial facilities", "Parking lot and garage cleaning with oil and grease removal", "HOA common area maintenance including sidewalks, pool decks, and clubhouses", "Flexible scheduling including evenings and weekends to minimize business disruption", "Ongoing maintenance contracts available for consistent property appearance"],
+      "process": "Commercial properties have unique needs. We start with a walkthrough to assess the scope of work, identify high-priority areas, and discuss any special requirements (tenant notifications, operating hour restrictions, etc.). Our crew arrives with commercial-grade equipment capable of handling large surface areas efficiently. We clean building exteriors with soft washing, hardscapes with surface cleaners, and use specialized treatments for grease, gum, and heavy staining. For ongoing clients, we create a maintenance schedule that keeps your property looking its best all year.",
+      "faqs": [
+        {"q": "Can you work outside business hours?", "a": "Yes. We understand that commercial cleaning often needs to happen when tenants or customers aren't present. We offer early morning, evening, and weekend scheduling to minimize disruption."},
+        {"q": "Do you offer maintenance contracts?", "a": "Absolutely. Many of our commercial clients prefer a recurring service schedule — monthly, quarterly, or semi-annual — to keep their property consistently clean. We offer discounted rates for contract clients."},
+        {"q": "What types of commercial properties do you clean?", "a": "Retail storefronts, office buildings, churches, HOA communities, apartment complexes, restaurants, gas stations, warehouses, and parking structures. If it has an exterior, we can clean it."},
+        {"q": "How do you handle large parking lots?", "a": "We use commercial surface cleaning equipment designed for high-volume work. For parking lots, we also offer gum removal and oil stain treatment. We can section off areas to maintain traffic flow during cleaning."}
+      ]
+    }
+  ]
+}

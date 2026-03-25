@@ -1,0 +1,27 @@
+# Wish Wash LLC
+# https://wishwashsc.com
+
+User-agent: *
+Allow: /
+
+# AI Crawlers — welcome
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Sitemap
+Sitemap: https://wishwashsc.com/sitemap.xml
+
+# LLM Content Guide
+# See /llms.txt for AI-optimized content summary
